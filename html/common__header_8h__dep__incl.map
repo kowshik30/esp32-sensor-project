@@ -1,0 +1,7 @@
+<map id="main/inc/common_header.h" name="main/inc/common_header.h">
+<area shape="rect" id="node1" title="Common header file including standard libraries and ESP&#45;IDF headers." alt="" coords="219,5,422,32"/>
+<area shape="rect" id="node2" href="$bh1750_8h.html" title="Header file for BH1750 light sensor driver I2C communication." alt="" coords="5,80,148,107"/>
+<area shape="rect" id="node3" href="$dht11_8h.html" title="Header file for DHT11 temperature and humidity sensor driver." alt="" coords="173,80,303,107"/>
+<area shape="rect" id="node4" href="$phsensor_8h.html" title="Header file for pH sensor using ADC on ESP32." alt="" coords="327,80,479,107"/>
+<area shape="rect" id="node5" href="$uart_8h.html" title="Header file for UART communication on ESP32." alt="" coords="503,80,623,107"/>
+</map>
